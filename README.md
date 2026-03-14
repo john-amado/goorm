@@ -453,8 +453,8 @@ func main() {
 
 GoORM 提供了详细的文档来帮助开发者理解和使用本库：
 
-- **[开发者指南](DEVELOPER_GUIDE.md)** - 详细的 API 文档、完整示例和最佳实践
-- **[开发者快速参考指南](DEVELOPER_QUICK_REFERENCE.md)** - 快速查阅的代码模板和模式选择指南
+- **[开发者指南](doc/DEVELOPER_GUIDE.md)** - 详细的 API 文档、完整示例和最佳实践
+- **[开发者快速参考指南](doc/DEVELOPER_QUICK_REFERENCE.md)** - 快速查阅的代码模板和模式选择指南
 
 这些文档提供了完整的代码示例和使用指导，也适合作为 AI 代码助手的参考文档。
 
